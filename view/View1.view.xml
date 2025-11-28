@@ -1,0 +1,27 @@
+<mvc:View controllerName="project6.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+     <ComboBox id="_IDGenListitem"  
+    items="{/Categories}" 
+    selectionChange="onSelectionChange">
+        <items>
+        <core:Item id= "_IDitems1"   text="{Name}"/>
+        </items>
+    </ComboBox>
+     <List id="Categorieslist" 
+    headerText="list of items" 
+    items="{Products}">
+        <items>
+            <StandardListItem id="_IDitems" 
+             title="{Name}" 
+             info="{Price}" 
+             infoState="Success" >
+             </StandardListItem>
+        </items>
+    </List> 
+     <Button  text="Createcategory" id="Create" activeIcon="sap-icon://create" 
+     icon="sap-icon://create" press="onCreatecategory" />
+    </Page>
+</mvc:View>
